@@ -1,0 +1,17 @@
+# 统一换行符，避免 Windows 提交后 diff 全变
+* text=auto eol=lf
+
+# Windows 批处理必须 CRLF，否则双击闪退
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+*.cmd text eol=crlf
+
+# 二进制：不要做文本转换
+*.pt binary
+*.pth binary
+*.safetensors binary
+*.zip binary
+*.png binary
+*.jpg binary
+
+# 中文文件名在 GitHub 上正常显示，本地 git status 需要 core.quotepath=false

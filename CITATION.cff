@@ -1,0 +1,59 @@
+cff-version: 1.2.0
+message: "若本项目的代码或权重对你的研究有帮助，请按以下格式引用。"
+title: "JEPA-Lite: A 14.6M-Parameter Text JEPA with Dual-Side Anti-Collapse Regularization"
+abstract: >-
+  一个可在普通 CPU 笔记本上从零训练、对话与强化学习投料的文本版联合嵌入预测架构（JEPA）。
+  编码器侧采用 I-JEPA 式多块掩码与 EMA 目标编码器，防塌缩同时施加需求侧 SIGReg（LeJEPA）
+  与供给侧 SADL 供需几何约束，并附带一个交叉注意力读出层用于文本生成。
+version: 1.0.0
+date-released: 2026-12-17
+license: Apache-2.0
+type: software
+authors:
+  - family-names: 雷
+    given-names: 麒
+    alias: 华友雷麒
+repository-code: "https://github.com/leiqi-ai/JEPA-Lite"
+url: "https://github.com/leiqi-ai/JEPA-Lite"
+keywords:
+  - JEPA
+  - joint-embedding predictive architecture
+  - self-supervised learning
+  - representation collapse
+  - world model
+  - small language model
+references:
+  - type: article
+    title: "Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture"
+    authors:
+      - family-names: Assran
+        given-names: Mahmoud
+      - family-names: Duquenne
+        given-names: Quentin
+      - family-names: Caron
+        given-names: Mathilde
+    year: 2023
+    notes: "I-JEPA, arXiv:2301.08243"
+  - type: article
+    title: "LeJEPA: Provable and Scalable Self-Supervised Learning Without Heuristics"
+    authors:
+      - family-names: Balestriero
+        given-names: Randall
+      - family-names: LeCun
+        given-names: Yann
+    year: 2025
+    notes: "SIGReg 各向同性高斯正则"
+  - type: article
+    title: "SADL: On the Demand-Supply Geometry of Representation Collapse"
+    authors:
+      - family-names: Sun
+        given-names: Junhan
+    year: 2026
+    notes: "arXiv:2611.21596"
+  - type: article
+    title: "A Path Towards Autonomous Machine Intelligence"
+    authors:
+      - family-names: LeCun
+        given-names: Yann
+    year: 2022
+    notes: "JEPA 世界模型蓝图"

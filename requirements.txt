@@ -1,0 +1,8 @@
+# JEPA-Lite 依赖（CPU 版即可跑，无需显卡）
+torch>=2.4.0
+numpy>=1.26          # 可选，仅用于少数数值工具
+safetensors>=0.4.0   # 发布包（model.safetensors）读写
+
+# 可选：投料时读取 Word / PDF
+# python-docx>=1.1
+# pypdf>=5.0

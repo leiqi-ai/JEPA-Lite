@@ -1,0 +1,40 @@
+{
+  "name": "micro",
+  "model": {
+    "vocab_size": 2048,
+    "d_model": 192,
+    "enc_depth": 4,
+    "n_head": 8,
+    "d_pred": 192,
+    "pred_depth": 2,
+    "d_z": 128,
+    "dec_d": 128,
+    "dec_depth": 2,
+    "max_len": 512,
+    "dropout": 0.0
+  },
+  "train": {
+    "seq_len": 192,
+    "batch_size": 8,
+    "lr": 0.001,
+    "min_lr": 0.0001,
+    "warmup": 30,
+    "steps": 300,
+    "weight_decay": 0.05,
+    "grad_clip": 1.0,
+    "ema": 0.995,
+    "lambda_d": 0.03,
+    "lambda_s": 0.01,
+    "lambda_ce": 0.5,
+    "num_targets": 4,
+    "target_scale": [0.15, 0.2],
+    "context_scale": [0.85, 1.0],
+    "reg_max_samples": 192,
+    "device": "auto",
+    "seed": 1337,
+    "log_every": 10,
+    "save_every": 150,
+    "grad_accum": 1
+  }
+}
+

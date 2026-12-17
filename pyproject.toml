@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jepla"
+version = "1.0.0"
+description = "JEPA-Lite：14.6M 参数的中文文本联合嵌入预测架构（可训练 / 可对话 / 可强化学习投料）"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [{ name = "雷麒（华友雷麒）" }]
+keywords = ["jepa", "self-supervised", "world-model", "pytorch", "chinese", "small-language-model"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "torch>=2.4.0",
+    "numpy>=1.26",
+    "safetensors>=0.4.0",
+]
+
+[project.optional-dependencies]
+docs = []          # 投料读取 Word/PDF 时自行安装 python-docx / pypdf
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+jepla = "jepla.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/leiqi-ai/JEPA-Lite"
+Documentation = "https://github.com/leiqi-ai/JEPA-Lite/blob/main/docs/使用手册.md"
+Issues = "https://github.com/leiqi-ai/JEPA-Lite/issues"
+
+[tool.setuptools]
+packages = ["jepla"]
+# 说明：configs/、data/ 属于运行时资源，不打包进 wheel；
+# 安装后请在项目根目录运行，或自行指定 --config 的绝对路径。

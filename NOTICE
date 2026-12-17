@@ -1,0 +1,37 @@
+JEPA-Lite（jepla）
+Copyright 2026 雷麒（华友雷麒）
+
+本产品包含由下述研究与论文启发、并按其公开方法独立实现的部分。原始论文与方法论的
+著作权、署名权归原作者所有；本仓库代码与权重为独立实现，未复制上述项目的源代码。
+
+学术来源与致谢
+------------------------------------------------------------------
+1. I-JEPA：Meta AI 的联合嵌入预测架构（图像版）
+   Assran et al., "Self-Supervised Learning from Images with a
+   Joint-Embedding Predictive Architecture", CVPR 2023, arXiv:2301.08243
+   本仓库借鉴：上下文/目标双塔 + 潜空间预测 + EMA 目标编码器（本项目将其迁移到字符级文本）
+
+2. LeJEPA / SIGReg：各向同性高斯正则
+   Balestriero & LeCun, "LeJEPA: Provable and Scalable Self-Supervised
+   Learning Without Heuristics"（SIGReg 正则项）
+   本仓库借鉴：以防塌缩的需求侧正则（本项目实现为多投影切片正态性检验，λ_D=0.03）
+
+3. SADL：供需几何损失
+   Sun Junhan et al., arXiv:2611.21596（2026-11-16）
+   本仓库借鉴：供给侧激发/传输几何约束（本项目实现为 excitation + transmission 两项，λ_S=0.01）
+
+4. INTACT / 孙俊涵相关工作
+   本仓库在架构讨论中引用其结论，但未包含其专有代码
+
+5. 世界模型蓝图
+   Y. LeCun, "A Path Towards Autonomous Machine Intelligence", 2022
+   本仓库借鉴：JEPA 作为世界模型的核心思想与"能量"视角
+
+第三方软件依赖（各自遵循其自身许可证）
+------------------------------------------------------------------
+PyTorch（BSD-3-Clause）、safetensors（Apache-2.0）、NumPy（BSD-3-Clause）
+
+免责声明
+------------------------------------------------------------------
+本软件按"原样"提供，不附带任何明示或暗示担保。模型训练于极小规模语料，
+输出可能包含事实错误、重复与无意义片段，不应作为事实来源或决策依据。

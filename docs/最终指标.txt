@@ -1,0 +1,7 @@
+设备：cpu
+  encoder_effective_rank        117.0433
+  encoder_excitation F_exc        0.6875
+  transmission F_tr               0.5147
+  latent_pred_loss                0.2425
+  readout_ce                      1.5136
+  readout_ppl                     4.5429

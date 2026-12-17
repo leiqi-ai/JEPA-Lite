@@ -1,0 +1,38 @@
+{
+  "architectures": [
+    "TextJEPA"
+  ],
+  "model_type": "jepa-lite",
+  "name": "lite",
+  "version": "1.0.0",
+  "license": "Apache-2.0",
+  "author": "雷麒（华友雷麒）",
+  "trained_steps": 299,
+  "model": {
+    "vocab_size": 4096,
+    "d_model": 320,
+    "enc_depth": 6,
+    "n_head": 8,
+    "d_pred": 320,
+    "pred_depth": 2,
+    "d_z": 256,
+    "dec_d": 192,
+    "dec_depth": 3,
+    "max_len": 512,
+    "dropout": 0.0
+  },
+  "params": {
+    "encoder": 8872960,
+    "target_encoder(EMA, frozen)": 8872960,
+    "predictor": 2836160,
+    "projector": 148992,
+    "decoder": 2727168,
+    "trainable_total": 14585280,
+    "all_total": 23458240
+  },
+  "tokenizer": "tokenizer.json",
+  "tied_weights": [
+    "decoder.head.weight"
+  ],
+  "notes": "文本版 JEPA：上下文/目标双编码器 + 窄预测器 + SIGReg 需求正则 + SADL 供需约束 + 读出层"
+}

@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 使用问题 / 命令怎么用
+    url: https://github.com/leiqi-ai/JEPA-Lite/blob/main/docs/%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.md
+    about: 先查 15 节使用手册，参数、默认值、常见坑都在里面。
+  - name: 安全漏洞
+    url: https://github.com/leiqi-ai/JEPA-Lite/security/policy
+    about: 请勿公开提交，按 SECURITY.md 的渠道私密报告。
+  - name: 指标口径与已知缺陷
+    url: https://github.com/leiqi-ai/JEPA-Lite/blob/main/MODEL_CARD.md
+    about: 报告"效果不好"之前，请先确认它在 MODEL_CARD 第 8/9 节的已知范围内。

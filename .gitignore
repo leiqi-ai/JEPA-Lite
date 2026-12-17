@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 权重与大文件
+# 规则：89.5 MB 的 model.safetensors 与 82.5 MB 的 zip 不进 Git（会让 clone 变慢、且接近 100 MB 硬限），
+# 只作为 GitHub Release 附件 + HuggingFace 文件分发；仓库里保留 config/tokenizer/README/SHA256SUMS 供校验。
+# 训练产物（体积大、含本机路径，一律不入库）
+checkpoints/
+*.pt
+!data/corpus.pt
+*.pth
+*.ckpt
+release/*.zip
+release/**/*.safetensors
+
+# 数据产物（索引可重建；语料 corpus.pt 体积小，保留以便复现训练）
+data/index.pt
+data/*.ledger.json
+data/*.jsonl
+
+# 运行产物
+*.log
+*.jsonl
+runs/
+outputs/
+tmp/
+_temp/
+_t/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+
+# 本地工具（便携版 git 等，不入库）
+.tools/
